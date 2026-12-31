@@ -1,0 +1,18 @@
+# Python y notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Datos descargados: se enlazan, no se suben
+datos/*.csv
+datos/*.xlsx
+datos/*.json
+datos/*.db
+datos/*.sqlite
+
+# Secretos
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
